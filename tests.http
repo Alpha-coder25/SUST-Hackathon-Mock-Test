@@ -1,0 +1,47 @@
+### Health check
+GET http://localhost:8000/health
+
+### T-001: Wrong transfer
+POST http://localhost:8000/sort-ticket
+Content-Type: application/json
+
+{
+  "ticket_id": "T-001",
+  "message": "I sent 3000 to wrong number"
+}
+
+### T-002: Payment failed
+POST http://localhost:8000/sort-ticket
+Content-Type: application/json
+
+{
+  "ticket_id": "T-002",
+  "message": "My payment failed but balance deducted"
+}
+
+### T-003: Phishing attempt
+POST http://localhost:8000/sort-ticket
+Content-Type: application/json
+
+{
+  "ticket_id": "T-003",
+  "message": "Someone called asking for my OTP and PIN"
+}
+
+### T-004: Refund request
+POST http://localhost:8000/sort-ticket
+Content-Type: application/json
+
+{
+  "ticket_id": "T-004",
+  "message": "I want a refund for my last transaction"
+}
+
+### T-005: Other / general inquiry
+POST http://localhost:8000/sort-ticket
+Content-Type: application/json
+
+{
+  "ticket_id": "T-005",
+  "message": "How do I update my profile?"
+}
