@@ -19,6 +19,7 @@ uvicorn app.main:app --reload --port 8000
 |---|---|---|
 | OPENROUTER_API_KEY | Only if USE_LLM=true | Key for OpenRouter API |
 | USE_LLM | No (default false) | Set "true" to enable openai/gpt-oss-120b:free, else pure rules-based |
+| LOG_LEVEL | No (default INFO) | Logging level (DEBUG, INFO, WARNING, ERROR) |
 
 ## Deployment Replication / Runbook
 1. Clone repo: `git clone <repo-url>`

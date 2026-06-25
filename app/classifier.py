@@ -5,7 +5,6 @@ Deterministic keyword + heuristic classification.
 No external dependencies beyond the standard library.
 """
 
-import os
 from typing import Optional
 
 # ── Banned tokens for agent_summary safety check ──
@@ -103,7 +102,6 @@ def classify(message: str, channel: Optional[str] = None, locale: Optional[str] 
         }
 
     msg_lower = message.lower()
-    matched_keywords: list[str] = []
 
     # ── Step 1: Phishing / social engineering (highest priority) ──
     phishing_kw = ["otp", "pin", "password", "card number", "cvv", "share your", "bkash agent called", "verify your account"]
